@@ -1,0 +1,15 @@
+{
+  "name": "playwright-cucumber-pom",
+  "version": "1.0.0",
+  "description": "Playwright + Cucumber BDD test suite with POM for login",
+  "scripts": {
+    "test": "cucumber-js --require features/**/*.js",
+    "install-browsers": "npx playwright install",
+    "test:headed": "cucumber-js --require features/**/*.js --format progress-bar"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^8.8.0",
+    "chai": "^4.3.7",
+    "playwright": "^1.41.0"
+  }
+}
